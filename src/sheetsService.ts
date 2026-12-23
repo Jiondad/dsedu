@@ -28,7 +28,7 @@ const SPREADSHEET_ID =
 export const API_URL =
   (import.meta as any).env?.VITE_APP_URL ||
   (import.meta as any).env?.APP_URL ||
-  'https://script.google.com/macros/s/AKfycbxgqCpWxmlGCAbVb7o3eOx1ndNfDHzRFs1dAfTxiCGC9fUTV_936fqGBQIMlgWtLdvg/exec';
+  'https://script.google.com/macros/s/AKfycbz4JqT4FOBG5Bko2xwtNkyjk5TTOC0iAF61-xyuNkpYeOZWA0lZ5iAf1qrdmr9XySsk/exec';
 
 /**
  * 앱스 스크립트 기반 설정을 반환합니다.
